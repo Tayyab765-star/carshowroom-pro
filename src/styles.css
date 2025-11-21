@@ -1,0 +1,16 @@
+:root {
+  --bg: #ffffff;
+  --fg: #111827;
+}
+[data-theme="dark"] {
+  --bg: #0b1220;
+  --fg: #e6eef8;
+  background: var(--bg);
+  color: var(--fg);
+}
+body { background: var(--bg); color: var(--fg); }
+.app-root { display:flex; height:100vh; }
+.sidebar { width:220px; min-width:160px; }
+.main { overflow:auto; }
+.card { background: rgba(255,255,255,0.9); }
+[data-theme="dark"] .card { background: rgba(20,20,30,0.9); color: var(--fg); }
